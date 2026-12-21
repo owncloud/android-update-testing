@@ -52,7 +52,7 @@ check_repo_changes
 `update_test` runs on `reactivecircus/android-emulator-runner` with:
 - API level 31, `google_apis` target, `x86_64`, `pixel_5` profile
 - KVM acceleration enabled via udev rule before the step runs
-- `disable-animations: true`; no snapshot, no window, no audio, `swiftshader_indirect` GPU, `-feature -Vulkan`
+- `disable-animations: true`; no snapshot, no window, no audio, `swiftshader_indirect` GPU, `-feature -Vulkan,-VirtioGpuNativeSync`
 - 4 096 MB RAM; crash logcat captured to `crash_log.txt` in parallel with the test run
 
 ## Artifacts produced by `update_test`
