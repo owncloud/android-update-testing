@@ -12,7 +12,7 @@ okhttp = "5.5.1"
 slf4jApi = "2.0.20"
 slf4jNop = "2.0.20"
 junit = "4.13.2"
-json = "20260814"
+json = "20261213"
 assertjCore = "3.27.7"
 
 [libraries]
